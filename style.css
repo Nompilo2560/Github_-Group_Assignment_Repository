@@ -1,0 +1,317 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #004080;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Main container */
+.login-box {
+    width: 450px;
+    background: white;
+    border-radius: 20px;
+    padding: 40px 35px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Logo area */
+.logo-area {
+    margin-bottom: 20px;
+}
+
+.logo {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Headings */
+h1 {
+    color: #004080;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.tagline {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* Form box */
+.form-box {
+    background: #B6D0E2;
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+/* Input fields */
+.form-box input {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 30px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+/* Row for checkbox and forgot link */
+.row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    margin: 10px 0 20px;
+}
+
+.row a {
+    color: #004080;
+    text-decoration: none;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #004080;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Main container */
+.login-box {
+    width: 450px;
+    background: white;
+    border-radius: 20px;
+    padding: 40px 35px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Logo area */
+.logo-area {
+    margin-bottom: 7px;
+}
+
+.logo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Headings */
+h1 {
+    color: #004080;
+    font-size: 32px;
+    margin-bottom: 2px;
+}
+
+.tagline {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* Form box */
+.form-box {
+    background: #B6D0E2;
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+/* Input fields */
+.form-box input {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 30px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+/* Forgot password row */
+.forgot-row {
+    text-align: right;
+    margin: 5px 0 20px;
+}
+
+.forgot-row a {
+    color: #004080;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.forgot-row a:hover {
+    text-decoration: underline;
+}
+
+/* Sign in button */
+.form-box button {
+    width: 100%;
+    background: #004080;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.form-box button:hover {
+    background: #002c55;
+}
+
+/* Sign up link */
+.signup-link {
+    margin-top: 18px;
+    font-size: 13px;
+}
+
+.signup-link a {
+    color: #004080;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Social section */
+.social-section {
+    margin: 20px 0;
+}
+
+.social-section p {
+    color: #888;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+/* Social icon buttons */
+.social-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.social-icon-btn {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 1px solid #ddd;
+    background: white;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    transition: all 0.2s;
+}
+
+.social-icon-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+
+.social-img {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+}
+/* RESPONSIVE FOR MOBILE PHONES */
+@media (max-width: 768px) {
+    .header-top {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .logo {
+        width: 50px;
+        height: 50px;
+    }
+    
+    header h1 {
+        font-size: 24px;
+    }
+    
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+    
+    nav a {
+        margin: 5px 10px;
+        font-size: 14px;
+    }
+    
+    main {
+        margin: 20px 15px !important;
+        padding: 15px !important;
+    }
+    
+    .login-box {
+        width: 90% !important;
+        margin: 20px auto !important;
+        padding: 25px 20px !important;
+    }
+    
+    .form-box {
+        padding: 20px !important;
+    }
+    
+    .social-buttons {
+        gap: 12px;
+    }
+    
+    .social-icon-btn {
+        width: 45px;
+        height: 45px;
+    }
+    
+    .social-img {
+        width: 24px;
+        height: 24px;
+    }
+    
+    footer {
+        font-size: 12px;
+        padding: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .login-box {
+        width: 95% !important;
+        padding: 20px 15px !important;
+    }
+    
+    .social-buttons {
+        gap: 8px;
+    }
+    
+    .social-icon-btn {
+        width: 40px;
+        height: 40px;
+    }
+}

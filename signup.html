@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sign Up - Memory Treasure</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="login-box">
+        
+        <div class="logo-area">
+            <img src="logo.png" alt="Memory Treasure Logo" class="logo" onerror="this.src='https://placehold.co/100x100/004080/white?text=MT'">
+        </div>
+        
+        <h1>Create Account</h1>
+        
+        <p class="tagline">Join the Memory Treasure community</p>
+        
+        <div class="form-box">
+            <input type="text" id="fullname" placeholder="Full name">
+            <input type="email" id="email" placeholder="Email address">
+            <input type="text" id="newUsername" placeholder="Username">
+            <input type="password" id="newPassword" placeholder="Password">
+            <input type="password" id="confirmPass" placeholder="Confirm password">
+            
+            <button onclick="createAccount()">Sign Up</button>
+            
+            <p class="signup-link">Already have an account? <a href="login.html">Sign In</a></p>
+        </div>
+        
+        <div class="social-section">
+            <p>Or sign up with</p>
+            <div class="social-buttons">
+                <button class="social-icon-btn" onclick="socialDemo('Facebook')">
+                    <img src="facebook.png" alt="Facebook" class="social-img">
+                </button>
+                <button class="social-icon-btn" onclick="socialDemo('TikTok')">
+                    <img src="tiktok.png" alt="TikTok" class="social-img">
+                </button>
+                <button class="social-icon-btn" onclick="socialDemo('Instagram')">
+                    <img src="instagram.png" alt="Instagram" class="social-img">
+                </button>
+            </div>
+        </div>
+        
+        <!-- TERMS TEXT REMOVED -->
+        
+    </div>
+    
+    <script>
+        function createAccount() {
+            let fullname = document.getElementById('fullname').value;
+            let email = document.getElementById('email').value;
+            let username = document.getElementById('newUsername').value;
+            let password = document.getElementById('newPassword').value;
+            let confirm = document.getElementById('confirmPass').value;
+            
+            if (fullname === "" || email === "" || username === "" || password === "") {
+                alert("Please fill in all fields");
+                return;
+            }
+            
+            if (password !== confirm) {
+                alert("Passwords do not match!");
+                return;
+            }
+            
+            if (password.length < 4) {
+                alert("Password must be at least 4 characters");
+                return;
+            }
+            
+            let existingUsers = localStorage.getItem('users');
+            let usersList = [];
+            
+            if (existingUsers) {
+                usersList = JSON.parse(existingUsers);
+            }
+            
+            for (let i = 0; i < usersList.length; i++) {
+                if (usersList[i].username === username) {
+                    alert("Username already taken! Please choose another.");
+                    return;
+                }
+                if (usersList[i].email === email) {
+                    alert("Email already registered! Please use another email.");
+                    return;
+                }
+            }
+            
+            let newUser = {
+                fullname: fullname,
+                email: email,
+                username: username,
+                password: password
+            };
+            
+            usersList.push(newUser);
+            localStorage.setItem('users', JSON.stringify(usersList));
+            
+            alert("Account created successfully! Please sign in.");
+            window.location.href = 'login.html';
+        }
+        
+        function socialDemo(platform) {
+            alert(platform + " sign up would work here.\n\nFor now, please use the form above to create an account.");
+        }
+    </script>
+</body>
+</html>
