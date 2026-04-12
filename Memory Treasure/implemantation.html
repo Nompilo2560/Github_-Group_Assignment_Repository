@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>WEB</title>
+</head>
+<body>
+  <style>
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+button{
+  margin: 5px;
+  padding: 8px 12px;
+  border: none;
+  background: #004080;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+button:hover{
+  background: #002f5b;
+}
+.memory-card{border-radius: 10px;
+}
+header, footer {
+  background: #004080;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+nav a {
+  margin: 0 10px;
+  color: white;
+  text-decoration: none;
+}
+main {
+  padding: 20px;
+}
+#memoryList {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px; /* increase spacing */
+  margin-top: 20px;
+}
+
+.memory-card {
+  border-bottom: 2px solid #ddd;
+  padding: 15px 0;
+}
+
+.memory-card:hover {
+  transform: scale(1.02);
+}
+
+.memory-card {
+  border-left: 5px solid #004080;
+}
+
+.dark {
+  background: #121212;
+  color: white;
+}
+
+.dark .memory-card {
+  background: #1e1e1e;
+  color: white;
+}
+/* RESPONSIVE FOR MOBILE PHONES */
+@media (max-width: 768px) {
+    .header-top {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .logo {
+        width: 50px;
+        height: 50px;
+    }
+    
+    header h1 {
+        font-size: 24px;
+    }
+    
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+    
+    nav a {
+        margin: 5px 10px;
+        font-size: 14px;
+    }
+    
+    main {
+        margin: 20px 15px !important;
+        padding: 15px !important;
+    }
+    
+    .login-box {
+        width: 90% !important;
+        margin: 20px auto !important;
+        padding: 25px 20px !important;
+    }
+    
+    .form-box {
+        padding: 20px !important;
+    }
+    
+    .social-buttons {
+        gap: 12px;
+    }
+    
+    .social-icon-btn {
+        width: 45px;
+        height: 45px;
+    }
+    
+    .social-img {
+        width: 24px;
+        height: 24px;
+    }
+    
+    footer {
+        font-size: 12px;
+        padding: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .login-box {
+        width: 95% !important;
+        padding: 20px 15px !important;
+    }
+    
+    .social-buttons {
+        gap: 8px;
+    }
+    
+    .social-icon-btn {
+        width: 40px;
+        height: 40px;
+    }
+}
+  </style>
+<header>
+<div style="display: flex; align-items: center; justify-content: center; gap: 15px; margin-bottom: 10px;">
+    <img src="logo.png" alt="Logo" style="width: 110px; height: 110px; border-radius: 50%;">
+  <h1 style="-webkit-text-stroke: 2px black; text-stroke: 2px black;"> <em>MEMORY</em> <sub>TREASURE</sub> </h1>
+    </div>
+  <nav>
+    <a href="login.html">Logout</a>
+    <a href="browse.html">Browse Capsule</a>
+    <a href="About.html">About</a>
+  </nav>
+</header>
+<main>
+
+  <button onclick="toggleDarkMode()">🌙 Dark Mode</button>
+  <section id="submit">
+    <h2>Submit Your Memory</h2>
+    <form id="memoryForm">
+      <input type="text" id="studentName" placeholder="Your Name" required>
+      <textarea id="memoryText" placeholder="Write your memory..." required></textarea>
+      <input type="file" id="file">
+      <input type="date" id="Date">
+      <button type="submit">Add to Capsule</button>
+    </form>
+    <select id="category">
+  <option value="School">School </option>
+  <option value="Friends">Friends </option>
+  <option value="Love">Love </option>
+  <option value="Other">Other </option>
+</select>
+  </section>
+  <img src="https://copilot.microsoft.com/th/id/BCO.65ec70f4-e2e1-4cc9-bcd7-de4be2842135.png" width="600" height="600">
+</main>
+<footer>
+  <p>MEMORY TREASURE • copyright 2026</p>
+</footer>
+
+
+</html>
+
+

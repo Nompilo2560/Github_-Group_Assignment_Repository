@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Reset Password - Memory Treasure</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="login-box">
+        
+        <div class="logo-area">
+            <img src="logo.png" alt="Memory Treasure Logo" class="logo" onerror="this.src='https://placehold.co/100x100/004080/white?text=MT'">
+        </div>
+        
+        <h1>Forgot Password?</h1>
+        
+        <p class="tagline">Enter your email to reset your password</p>
+        
+        <div class="form-box">
+            <input type="email" id="resetEmail" placeholder="Enter your email address">
+            
+            <button onclick="sendReset()">Send Reset Link</button>
+            
+            <p class="signup-link"><a href="login.html">Back to Sign In</a></p>
+        </div>
+        
+    </div>
+    
+    <script>
+        function sendReset() {
+            let email = document.getElementById('resetEmail').value;
+            
+            if (email === "") {
+                alert("Please enter your email address");
+                return;
+            }
+            
+            let existingUsers = localStorage.getItem('users');
+            let usersList = [];
+            
+            if (existingUsers) {
+                usersList = JSON.parse(existingUsers);
+            }
+            
+            let found = false;
+            let foundPassword = "";
+            
+            for (let i = 0; i < usersList.length; i++) {
+                if (usersList[i].email === email) {
+                    found = true;
+                    foundPassword = usersList[i].password;
+                    break;
+                }
+            }
+            
+            if (found) {
+                alert("Reset link sent to " + email + "\n\n(Your password is: " + foundPassword + ")");
+            } else {
+                alert("No account found with that email. Please sign up first.");
+            }
+            
+            document.getElementById('resetEmail').value = "";
+        }
+    </script>
+</body>
+</html>
